@@ -1,17 +1,11 @@
-//
-//  demoApp.swift
-//  demo
-//
-//  Created by Crystal Tang on 2026/3/3.
-//
-
 import SwiftUI
 
 @main
 struct demoApp: App {
+    // 這裡呼叫我們在 GameView.swift 建立的入口視圖
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainEntryView()
         }
     }
 }
